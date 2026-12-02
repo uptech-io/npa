@@ -1,7 +1,9 @@
 FROM ghcr.io/openappsec/agent-unified:1.1.36
 
-LABEL br.com.uptech.image.name="@uptech/nginx-proxy-agent"
-LABEL br.com.uptech.image.vendor="UPTECH"
+LABEL org.opencontainers.image.authors="UPTECH <contato@uptech.com.br>" \
+      org.opencontainers.image.title="Nginx-Proxy-Agent" \
+      org.opencontainers.image.vendor="UPTECH" \
+      org.opencontainers.image.source="https://github.com/uptech-io/npa"
 
 ENV UV_NO_DEV=1 \
     PYTHONDONTWRITEBYTECODE=1 \
